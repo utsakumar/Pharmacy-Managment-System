@@ -1,0 +1,16 @@
+E:\class c#\Mine\finalProject(pharmacy managment system)\bin\Debug\finalProject(pharmacy managment system).exe.config
+E:\class c#\Mine\finalProject(pharmacy managment system)\bin\Debug\finalProject(pharmacy managment system).exe
+E:\class c#\Mine\finalProject(pharmacy managment system)\bin\Debug\finalProject(pharmacy managment system).pdb
+E:\class c#\Mine\finalProject(pharmacy managment system)\obj\Debug\finalProject(pharmacy managment system).csproj.AssemblyReference.cache
+E:\class c#\Mine\finalProject(pharmacy managment system)\obj\Debug\finalProject_pharmacy_managment_system_.loginform.resources
+E:\class c#\Mine\finalProject(pharmacy managment system)\obj\Debug\finalProject_pharmacy_managment_system_.Properties.Resources.resources
+E:\class c#\Mine\finalProject(pharmacy managment system)\obj\Debug\finalProject(pharmacy managment system).csproj.GenerateResource.cache
+E:\class c#\Mine\finalProject(pharmacy managment system)\obj\Debug\finalProject(pharmacy managment system).csproj.CoreCompileInputs.cache
+E:\class c#\Mine\finalProject(pharmacy managment system)\obj\Debug\finalProject(pharmacy managment system).exe
+E:\class c#\Mine\finalProject(pharmacy managment system)\obj\Debug\finalProject(pharmacy managment system).pdb
+E:\class c#\Mine\finalProject(pharmacy managment system)\obj\Debug\finalProject_pharmacy_managment_system_.Admin.resources
+E:\class c#\Mine\finalProject(pharmacy managment system)\obj\Debug\finalProject_pharmacy_managment_system_.Manager.resources
+E:\class c#\Mine\finalProject(pharmacy managment system)\obj\Debug\finalProject_pharmacy_managment_system_.UserHandle.resources
+E:\class c#\Mine\finalProject(pharmacy managment system)\obj\Debug\finalProject_pharmacy_managment_system_.ProductHandle.resources
+E:\class c#\Mine\finalProject(pharmacy managment system)\obj\Debug\finalProject_pharmacy_managment_system_.Sellcontrol.resources
+E:\class c#\Mine\finalProject(pharmacy managment system)\obj\Debug\finalProject_pharmacy_managment_system_.Sellinginfo.resources

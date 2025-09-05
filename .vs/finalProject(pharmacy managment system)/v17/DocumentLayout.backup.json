@@ -1,0 +1,394 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|e:\\class c#\\mine\\finalproject(pharmacy managment system)\\sellinginfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:sellinginfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|e:\\class c#\\mine\\finalproject(pharmacy managment system)\\sellinginfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:sellinginfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|e:\\class c#\\mine\\finalproject(pharmacy managment system)\\sellcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:sellcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\sellcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:sellcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\sellcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:sellcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\userhandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:userhandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\userhandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:userhandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\userhandle.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:userhandle.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\producthandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:producthandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|e:\\class c#\\mine\\finalproject(pharmacy managment system)\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|e:\\class c#\\mine\\finalproject(pharmacy managment system)\\sellcontrol.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:sellcontrol.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\producthandle.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:producthandle.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\producthandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:producthandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\admin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FD2473-EE95-46CF-B2EA-2E23BD1F9112}|finalProject(pharmacy managment system).csproj|solutionrelative:admin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sellinginfo.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Sellinginfo.cs",
+              "RelativeDocumentMoniker": "Sellinginfo.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Sellinginfo.cs",
+              "RelativeToolTip": "Sellinginfo.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T16:13:17.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sellinginfo.cs [Design]",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Sellinginfo.cs",
+              "RelativeDocumentMoniker": "Sellinginfo.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Sellinginfo.cs [Design]",
+              "RelativeToolTip": "Sellinginfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T16:10:30.583Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "loginform.Designer.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\loginform.Designer.cs",
+              "RelativeDocumentMoniker": "loginform.Designer.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\loginform.Designer.cs",
+              "RelativeToolTip": "loginform.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T14:58:12.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Sellcontrol.resx",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Sellcontrol.resx",
+              "RelativeDocumentMoniker": "Sellcontrol.resx",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Sellcontrol.resx",
+              "RelativeToolTip": "Sellcontrol.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-06-24T13:58:38.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductHandle.Designer.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\ProductHandle.Designer.cs",
+              "RelativeDocumentMoniker": "ProductHandle.Designer.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\ProductHandle.Designer.cs",
+              "RelativeToolTip": "ProductHandle.Designer.cs",
+              "ViewState": "AgIAAEkBAAAAAAAAAAAgwGYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:26:11.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Sellcontrol.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Sellcontrol.cs",
+              "RelativeDocumentMoniker": "Sellcontrol.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Sellcontrol.cs",
+              "RelativeToolTip": "Sellcontrol.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T11:29:39.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\DataAccess.cs",
+              "RelativeDocumentMoniker": "DataAccess.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\DataAccess.cs",
+              "RelativeToolTip": "DataAccess.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAUwE0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T20:45:21.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Sellcontrol.Designer.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Sellcontrol.Designer.cs",
+              "RelativeDocumentMoniker": "Sellcontrol.Designer.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Sellcontrol.Designer.cs",
+              "RelativeToolTip": "Sellcontrol.Designer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T19:25:13.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserHandle.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\UserHandle.cs",
+              "RelativeDocumentMoniker": "UserHandle.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\UserHandle.cs",
+              "RelativeToolTip": "UserHandle.cs",
+              "ViewState": "AgIAAAQBAAAAAAAAAAAqwBoBAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T14:19:46.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Sellcontrol.cs [Design]",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Sellcontrol.cs",
+              "RelativeDocumentMoniker": "Sellcontrol.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Sellcontrol.cs [Design]",
+              "RelativeToolTip": "Sellcontrol.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T11:13:00.559Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductHandle.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\ProductHandle.cs",
+              "RelativeDocumentMoniker": "ProductHandle.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\ProductHandle.cs",
+              "RelativeToolTip": "ProductHandle.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T20:39:43.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserHandle.Designer.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\UserHandle.Designer.cs",
+              "RelativeDocumentMoniker": "UserHandle.Designer.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\UserHandle.Designer.cs",
+              "RelativeToolTip": "UserHandle.Designer.cs",
+              "ViewState": "AgIAAHgBAAAAAAAAAAAQwIIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T21:02:05.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductHandle.cs [Design]",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\ProductHandle.cs",
+              "RelativeDocumentMoniker": "ProductHandle.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\ProductHandle.cs [Design]",
+              "RelativeToolTip": "ProductHandle.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T20:19:38.858Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "loginform.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\loginform.cs",
+              "RelativeDocumentMoniker": "loginform.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\loginform.cs",
+              "RelativeToolTip": "loginform.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowDAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T17:27:07.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T15:48:15.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserHandle.cs [Design]",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\UserHandle.cs",
+              "RelativeDocumentMoniker": "UserHandle.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\UserHandle.cs [Design]",
+              "RelativeToolTip": "UserHandle.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T14:17:22.289Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "loginform.cs [Design]",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\loginform.cs",
+              "RelativeDocumentMoniker": "loginform.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\loginform.cs [Design]",
+              "RelativeToolTip": "loginform.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T14:06:19.596Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Manager.cs",
+              "RelativeDocumentMoniker": "Manager.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Manager.cs",
+              "RelativeToolTip": "Manager.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwDMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T12:31:07.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Manager.cs [Design]",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Manager.cs",
+              "RelativeDocumentMoniker": "Manager.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Manager.cs [Design]",
+              "RelativeToolTip": "Manager.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T12:31:03.076Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Admin.cs [Design]",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Admin.cs",
+              "RelativeDocumentMoniker": "Admin.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Admin.cs [Design]",
+              "RelativeToolTip": "Admin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T12:14:08.334Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Admin.Designer.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Admin.Designer.cs",
+              "RelativeDocumentMoniker": "Admin.Designer.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Admin.Designer.cs",
+              "RelativeToolTip": "Admin.Designer.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAowDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T12:13:22.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Admin.cs",
+              "RelativeDocumentMoniker": "Admin.cs",
+              "ToolTip": "E:\\class c#\\Mine\\finalProject(pharmacy managment system)\\Admin.cs",
+              "RelativeToolTip": "Admin.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAiwEwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T12:12:59.035Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
